@@ -4,6 +4,15 @@ Read this before planning any non-trivial edit. After every video, append 1-5 le
 broke, what the user loved or rejected), newest first, one line each, under a dated heading. Preferences go to
 style memory (`editor style note`), timings to `editor effort record`; this file is for craft and process.
 
+## 2026-11-26 SDS 321 poster video
+- [poster] A length target is reached with pauses between sections (2-3 s, music up, poster moving to the next section), never by slowing speech; the webcam stays live with a ping-pong of the silent second after the take
+- [poster] Cards and zooms can start on the same words: put the card in the corner opposite the section and move the section into the other half, so neither waits for the other
+- [poster] ffmpeg: one input read twice in a filter graph (a take and a hold from its tail) deadlocks; give the hold its own -ss/-t input, and settb=1/30 after concat before xfade
+- [poster] Thick caption outlines eat word spaces: draw each word separately with a gap of space + 2x stroke
+- [poster] Webcam with glasses and a backlit ceiling: Haar default cascade misses faces; alt2 cascade + equalizeHist finds them
+- [poster] Vosk mishears (covariance -> 'korea kobe bryants'): correct against the user's script, retime with editor retext, and list the uncertain caption words at delivery
+- [poster] Ask for every asset in the brief up front (poster hi-res, music file): a draft with a labelled placeholder keeps the edit moving meanwhile
+
 ## 2026-11-07 Footage checks
 - [footage] Run editor inventory before planning: it names clips whose sound track is silent (a muted mic); plan now stops on all-silent takes, and a landscape take in an upright video fills the frame (sides cropped) - check its framing on the contact sheet
 

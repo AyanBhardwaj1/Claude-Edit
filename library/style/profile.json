@@ -738,6 +738,20 @@
       "scope": "brand:walk-free",
       "date": "2026-11-06",
       "source": ""
+    },
+    {
+      "id": "0adf14ca",
+      "text": "Never slow my voice down to change the length; to reach a target length, add pauses between sections (music up, live webcam), not speed changes",
+      "scope": "global",
+      "date": "2026-11-26",
+      "source": ""
+    },
+    {
+      "id": "b720589a",
+      "text": "Approved the SDS 321 poster video: poster-left / webcam-right layout, cards cued to my words, faint ducked music, captions from what I actually said; aim close to the length limit (1:50 of 2:00)",
+      "scope": "kind:poster-presentation",
+      "date": "2026-11-26",
+      "source": ""
     }
   ]
 }

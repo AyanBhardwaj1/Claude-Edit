@@ -69,3 +69,5 @@ Update it with `editor style note` (what the user says) and `editor style learn`
 - [global] Music and ambience must sit well under on-camera dialogue and skits; we have to hear ourselves clearly  `c4828fe9` (2026-11-06)
 - [global] When we're short on time, do it fast and send a draft; when asked, spend more time for better quality  `f5139933` (2026-11-06)
 - [brand:walk-free] Walk-Free demo look (approved): app screens on an ivory frame with rounded corners and soft shadow, push-ins and punch-ins, small Meta model pills, captions in a dark box, checklist and chips graphics, logo sting, hot-to-cool grade, end card over a blurred freeze-frame  `c7bc67a0` (2026-11-06)
+- [global] Never slow my voice down to change the length; to reach a target length, add pauses between sections (music up, live webcam), not speed changes  `0adf14ca` (2026-11-26)
+- [kind:poster-presentation] Approved the SDS 321 poster video: poster-left / webcam-right layout, cards cued to my words, faint ducked music, captions from what I actually said; aim close to the length limit (1:50 of 2:00)  `b720589a` (2026-11-26)
