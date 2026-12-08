@@ -8,8 +8,8 @@
    },
    "audio:standard": {
     "last": "2026-12-08",
-    "rate": 10.129,
-    "runs": 3
+    "rate": 10.851,
+    "runs": 5
    },
    "captions:rush": {
     "last": "2026-11-06",
@@ -18,8 +18,8 @@
    },
    "captions:standard": {
     "last": "2026-12-08",
-    "rate": 0.066,
-    "runs": 2
+    "rate": 0.037,
+    "runs": 4
    },
    "capture:standard": {
     "last": "2026-11-06",
@@ -113,8 +113,8 @@
    },
    "track:standard": {
     "last": "2026-12-08",
-    "rate": 25.285,
-    "runs": 3
+    "rate": 30.277,
+    "runs": 5
    },
    "transcribe:rush": {
     "last": "2026-11-06",
