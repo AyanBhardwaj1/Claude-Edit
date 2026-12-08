@@ -752,6 +752,13 @@
       "scope": "kind:poster-presentation",
       "date": "2026-11-26",
       "source": ""
+    },
+    {
+      "id": "99f26e60",
+      "text": "Work fast: split editing work across parallel sub-agents and send drafts quickly",
+      "scope": "global",
+      "date": "2026-12-08",
+      "source": ""
     }
   ]
 }

@@ -2,3 +2,9 @@
 # Used as a Whisper prompt hint; fix the rest with `editor retext`.
 Claude Code
 WhisperX
+Grok
+xAI
+SuperGrok
+Cursor
+UT Austin
+Longhorns

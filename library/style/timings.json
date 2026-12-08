@@ -7,9 +7,9 @@
     "runs": 17
    },
    "audio:standard": {
-    "last": "2026-11-06",
-    "rate": 9.005,
-    "runs": 1
+    "last": "2026-12-08",
+    "rate": 10.129,
+    "runs": 3
    },
    "captions:rush": {
     "last": "2026-11-06",
@@ -17,9 +17,9 @@
     "runs": 17
    },
    "captions:standard": {
-    "last": "2026-11-06",
-    "rate": 0.092,
-    "runs": 1
+    "last": "2026-12-08",
+    "rate": 0.066,
+    "runs": 2
    },
    "capture:standard": {
     "last": "2026-11-06",
@@ -32,9 +32,9 @@
     "runs": 4
    },
    "check:standard": {
-    "last": "2026-11-06",
-    "rate": 77.146,
-    "runs": 1
+    "last": "2026-12-08",
+    "rate": 47.507,
+    "runs": 3
    },
    "composite:rush": {
     "last": "2026-11-06",
@@ -52,9 +52,9 @@
     "runs": 3
    },
    "cut:standard": {
-    "last": "2026-11-06",
-    "rate": 0.787,
-    "runs": 1
+    "last": "2026-12-08",
+    "rate": 3.839,
+    "runs": 2
    },
    "mix:rush": {
     "last": "2026-11-06",
@@ -92,9 +92,9 @@
     "runs": 3
    },
    "plan:standard": {
-    "last": "2026-11-06",
-    "rate": 0.708,
-    "runs": 1
+    "last": "2026-12-08",
+    "rate": 0.477,
+    "runs": 2
    },
    "render:rush": {
     "last": "2026-11-06",
@@ -102,9 +102,9 @@
     "runs": 3
    },
    "render:standard": {
-    "last": "2026-11-06",
-    "rate": 147.777,
-    "runs": 1
+    "last": "2026-12-08",
+    "rate": 187.889,
+    "runs": 3
    },
    "track:rush": {
     "last": "2026-11-06",
@@ -112,13 +112,18 @@
     "runs": 16
    },
    "track:standard": {
-    "last": "2026-11-06",
-    "rate": 8.72,
-    "runs": 1
+    "last": "2026-12-08",
+    "rate": 25.285,
+    "runs": 3
    },
    "transcribe:rush": {
     "last": "2026-11-06",
     "rate": 18.0,
+    "runs": 1
+   },
+   "transcribe:standard": {
+    "last": "2026-12-08",
+    "rate": 15.997,
     "runs": 1
    }
   }
